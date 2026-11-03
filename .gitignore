@@ -1,0 +1,10 @@
+target/
+project/target/
+project/project/
+.bsp/
+.idea/
+.metals/
+.bloop/
+*.class
+*.log
+.claude/settings.local.json
